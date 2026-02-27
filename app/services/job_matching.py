@@ -11,11 +11,40 @@ def safe_score(v):
         return 0.0
 
 
+# ── poids par défaut (utilisés quand aucun score personnalisé) ──────────
+DEFAULT_WEIGHTS = {
+    "skillsFit":       0.35,
+    "experienceFit":   0.25,
+    "projectsFit":     0.20,
+    "educationFit":    0.10,
+    "communicationFit":0.10,
+}
+
+def _safe_weights(job_scores):
+    """
+    ✅ FIX BUG 1: normalize_weights_strict(None) crashait.
+    Si pas de scores → retourner les poids par défaut.
+    """
+    if not job_scores or not isinstance(job_scores, dict):
+        return DEFAULT_WEIGHTS
+    # Vérifier que les valeurs sont non-nulles
+    vals = [v for v in job_scores.values() if v is not None and v != 0]
+    if not vals:
+        return DEFAULT_WEIGHTS
+    try:
+        result = normalize_weights_strict(job_scores)
+        required = {"skillsFit", "experienceFit", "projectsFit", "educationFit", "communicationFit"}
+        if required.issubset(result.keys()):
+            return result
+    except Exception as e:
+        print(f"⚠️  normalize_weights_strict failed: {e} — using defaults")
+    return DEFAULT_WEIGHTS
+
 # =========================================================
 def analyze_job_match(cv_text: str, job: dict) -> dict:
     # ================= VALIDATION =================
     job_scores = job.get("scores")
-    weights = normalize_weights_strict(job_scores)
+    weights = _safe_weights(job_scores)  # ✅ FIX: plus de crash si scores=None
 
     # ================= BUILD SKILLS TEXT =================
     hard_skills = job.get("hardSkills", [])

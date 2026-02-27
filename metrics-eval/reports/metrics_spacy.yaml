@@ -1,6 +1,0 @@
-model: spaCy / règles
-totalCVsCompared: 0
-error: ❌ No common IDs found between ground_truth and predictions. Check filename/cvId
-  mapping.
-sections: {}
-global: {}
