@@ -1,0 +1,1054 @@
+[
+  {
+    "job_id": "6780a28f-6bff-4095-865d-559bd9dc76db",
+    "status": "COMPLETED",
+    "filename": "1.pdf",
+    "result": {
+      "nom": "Mike Kisasati Wanaswa",
+      "email": "mikewanaswa@gmail.com",
+      "telephone": "0717 550 926",
+      "adresse": "Mombasa, Kenya",
+      "titre_poste": null,
+      "profil": "Utiliser les dernières inventions en télécommunication et technologie de l'information pour avoir un impact positif sur les individus, les entreprises et les organisations",
+      "experience_professionnelle": [
+        {
+          "poste": "Fixed Data Network Technician",
+          "entreprise": "Ben's Electronics Services Ltd",
+          "lieu": "Mombasa, Kenya",
+          "periode": "Avril 2011 - à ce jour",
+          "description": "Survey, installation, intégration, maintenance, support et décommissionnement de services de données fixes utilisant diverses technologies d'accès (WIMAX, FIBER, MICROWAVES et Wi-Fi) pour Safaricom Ltd. Installation et support de Ceragon's IP20 Access Technology pour Airtel (K). Installation et support de Cambridge P2MP Solutions pour Safaricom. Splicing et terminaison de fibres optiques, déploiement, support et maintenance. Conception, installation et support technique de réseaux WAN/LAN (câblage structuré). Installation et support de systèmes de sécurité CCTV, IP Cameras, Biometrics Security Controls. Installation et support de liens RADWIN P2P et Ceragon PTMP. Installation et support de Telrad Wimax BTS. Configuration et support de Wi-Fi. Installation et support d'E1 et SIP/VoIP. Intégration de systèmes sur les plateformes Cisco, HP et Huawei pour MPLS, P2P, VPN et Internet. Installation de Fixed LTE pour les clients d'entreprise de Safaricom."
+        },
+        {
+          "poste": "Freelance Computer Technician",
+          "entreprise": "Auto-employé",
+          "lieu": "Mombasa, Kenya",
+          "periode": "Septembre 2010 - Avril 2011",
+          "description": "Installation de logiciels et de matériel pour les PC, les serveurs et les imprimantes. Conception et maintenance de sites web. Réparation de PC, d'imprimantes, de scanners et d'autres accessoires informatiques. Conception, installation et support de réseaux LAN/WAN."
+        },
+        {
+          "poste": "Scanning Officer/System Administrator",
+          "entreprise": "Interim Independent Electoral Commission",
+          "lieu": null,
+          "periode": "Mars 2010 - Août 2010",
+          "description": "Scanning de formulaires OMR pour extraire des données pour les électeurs. Création et maintenance de la base de données des électeurs. Formation et support des utilisateurs finaux sur le système de gestion des électeurs. Administration de MMC et de serveurs de messagerie. Gestion de réseau et récupération de données. Réparation et maintenance de scanners, d'imprimantes et d'ordinateurs."
+        },
+        {
+          "poste": "Freelance Computer Technician",
+          "entreprise": "Auto-employé",
+          "lieu": null,
+          "periode": "Janvier 2009 - Mars 2010",
+          "description": "Installation de logiciels et de matériel pour les PC, les serveurs et les imprimantes. Réparation de PC, d'imprimantes, de scanners et d'autres accessoires informatiques. Support de réseaux LAN/WAN."
+        }
+      ],
+      "formation": [
+        {
+          "diplome": "Diplôme en ingénierie informatique, administration de systèmes et support",
+          "etablissement": "Inoorero University (Kenya School of Professional Studies)",
+          "lieu": "Nairobi, Kenya",
+          "periode": "Septembre 2007 - Décembre 2008",
+          "specialite": null
+        },
+        {
+          "diplome": "KCSE",
+          "etablissement": "Bungoma High School",
+          "lieu": "Bungoma, Kenya",
+          "periode": "Février 1997 - Novembre 2000",
+          "specialite": null
+        },
+        {
+          "diplome": "KCPE",
+          "etablissement": "Bungoma DEB Primary School",
+          "lieu": "Bungoma, Kenya",
+          "periode": "Janvier 1989 - Décembre 1996",
+          "specialite": null
+        }
+      ],
+      "competences": {
+        "langages_programmation": [],
+        "frameworks": [],
+        "outils": [
+          "Wi-Fi",
+          "CCTV",
+          "IP Cameras",
+          "Biometrics Security Controls",
+          "RADWIN P2P",
+          "Ceragon PTMP",
+          "Telrad Wimax BTS",
+          "E1",
+          "SIP/VoIP",
+          "Cisco",
+          "HP",
+          "Huawei"
+        ],
+        "bases_donnees": [],
+        "autres": [
+          "Fibres optiques",
+          "Splicing",
+          "Terminaison",
+          "Déploiement",
+          "Maintenance",
+          "Conception de réseaux WAN/LAN",
+          "Câblage structuré"
+        ]
+      },
+      "langues": [
+        { "langue": "Anglais", "niveau": "Bien parlé" },
+        { "langue": "Swahili", "niveau": "Bien parlé" }
+      ],
+      "certifications": [
+        {
+          "nom": "Radwin Installer, P2P, P2MP",
+          "organisme": "Amiran Communications",
+          "date": "Juillet 2018"
+        },
+        {
+          "nom": "VectarStar Installation",
+          "organisme": "Cambridge Broadband Networks Kenya Ltd",
+          "date": "Mars 2018"
+        },
+        {
+          "nom": "Ceragon Certified Rollout Professional IP20C/S/E/N",
+          "organisme": "Ceragon Networks",
+          "date": "Janvier 2018"
+        },
+        {
+          "nom": "Ruckus Wireless Certified Associate - Support Engineer (RWCA-SupE)",
+          "organisme": "E Learning - Ruckus",
+          "date": "Juin 2017"
+        },
+        {
+          "nom": "CCNA",
+          "organisme": "IAT Mombasa",
+          "date": "Janvier 2017 - Mars 2017"
+        },
+        {
+          "nom": "Fall Arrest Technician/Work at Height",
+          "organisme": "Viscar Industrial Capacity Ltd",
+          "date": "Juillet 2015"
+        }
+      ],
+      "projets": [],
+      "activites": [],
+      "reseaux_sociaux": { "linkedin": null, "github": null, "autres": null },
+      "texte_brut": " \n \n \n \n \n \n \n \nPersonal Information  CURRICULUM VITAE  \n \nFull Names  : Mike Kisasati  Wanaswa  \nID Card  No. 22859930  \nPostal  Address  : P.O. Box 85575 80100  Mombasa  \nTelephone  No. 0717 550  926 \nEmail  Address  : mikewanaswa@gmail.com  \nLanguages  : Well spoken English and Swahili \nPurpose  \nTo put in use the latest inventions in Telecommunication and Information Technology for a positive impact  \nin Individuals, Business Enterprises and Corporate Organizations.  \\n \nWork Experience  \nDate  : April 2011 – To Date  \nPosition  : Fixed Data Network  Technician  \nEmployer  : Ben’s Electronics Services Ltd,  Mombasa  \nDuties  : Survey, Installation, Integration, Maintenance, Support and Decommissioning \nof Fixed Data Services using various Access Technologies (WIMAX, FIBER, \nMICROWAVES and Wi -Fi) for Safaricom  Ltd. \n: Surv ey, Installation and Support of Ceragon’s IP20 Access Technology for Airtel (K)  \n: Survey , Installation and Support of Cambridge P2MP Solutions for Safaricom.  \n: Fiber Optics Splicing and terminations, deployment, support and maintenance  \n: WAN/LAN Design, i nstallation and Technical Support (Structured Cabling)  \n: Installation and support for CCTV, IP Cameras, Biometrics Security Controls.  \n: Installation and Support for RADWIN P2P Links and Ceragon PTMP,Links.  \n: Installation and support for Telrad Wimax BTS  \n: WI-FI setup, maintenance and Support.  \n: E1 and SIP/VoIP installation and support  \n: Systems Integration on Cisco, HP and Huawei Platforms for MPLS, P2P,VPN and \nInternet.  \n: Fixed LTE installation for Safaricom’s Enterprise clients.  \nDate  : September 2010 - April  2011  \nPosition  : Freelance Computer  Technician  \nEmployer  : Self Employed in  Mombasa  \nDuties  : Installation of software and hardware for PCs, Servers,  Printers.  \n: Web design and website maintenance.  \n: Repair of PCs, Printers, Scanners and other computer accessories  \n: LAN/WAN design, installation and support.  \nDate  : March 2010 – August  2010  \nPosition  : Scanning Officer/System  Administrator  \nEmployer  : Interim Independent Electoral  Commission  \nDuties  : Sca nning of OMR Forms to extract data for the  voters  \n: Creation and maintenance of Voters’ database/Register  \n: End User training and support on Voter Management System  \n: MMC Administration/ Mail servers administration.  \n\n: Network Management & Data Recovery  \n: Repair and maintenance of Scanner, printers and Computers.  \nDate  : January 2009 - March  2010  \nPosition  : Freelance Computer  Technician  \nDuties  : Installation  of software and hardware for PCs, Servers,  Printers.  \n: Repair of PCs, Printers, Scanners and other computer accessories  \n: LAN/WAN Support.  \n \nEducational Background  \nDate  : September 2007 – December  2008  \nInstitution   : Inoorero University ( Kenya School of Pr ofessional studies ) - Nairobi \nCourse   : Diploma in Computer Engineering, System Administration and Support \nGrade  : Credit  \n \nDate  : Feb 1997 – November  2000  \nInstitution  : Bungoma High School,  Bungoma  \nGrade  : KCSE Mean Grade B - (Minus)  \n \nDate  : Jan 1989 – December  1996  \nInstitution  : Bungoma DEB Primary School,  Bungoma  \nGrade  : KCPE 444 out of 700  Marks  \n \nProfessional Trainings  \nDate  : July  2018  \nInstitution  : Amiran  Communications  \nCourse  : Radwin Installer , P2P,  P2MP  \nGrade  : Distinction  \n \nDate  : Ma rch 2018  \nInstitution  : Cambridge Broadband Networks Kenya  Ltd \nCourse  : VectarStar  Installation.  \nGrade  : Distinction  \n \nDate  : Jan  2018  \nInstitution  : Ceragon  Networks  \nCourse  : Ceragon Certified Rollout Professional  IP20C/S/E/N  \nGrade  : Distinction  \nDate  : June  2017  \nInstitution  : E Learning - Ruckus  \nCourse  : Ruckus Wireless Certified Associate – Support Engineer  (RWCA -SupE)  \nGrade  : Distinction  \n \nDate  : Jan 2017 to Mar  2017  \nInstitution  : IAT  Mombasa  \nCourse  : CCNA  \nGrade  : Distinction  \nDate  : July  2015  \nInstitution  : Viscar Industrial Capacity  Ltd \nCourse  : Fall Arrest Technician/Work at  Height  \nGrade  : Distinction  \nNote: Am in possession of a clean Class BCE Driving license \nReferees  \nPatrick Odame  \nRegional Election Coordinator, Bungoma  \nP.O. Box 2568, 50200, Bungoma \nPhone No. 0720 255 059  \nsnyodame@yahoo.co.uk  \n \nCyrus Soi  \nProjects Manager, Bens Electronics  \nP. O. Box 726 , 80100 Mombasa \nPhone 0710466547  \ninfo@benselectronics.co.ke  \n \nChristine Owuor  \nFixed Access Engineer, Safaricom \nP O. Box 66827 00800 Nairobi  \nPhone No. 0724 360 530  \ncowuor@safaricom.co.ke  \n \nKelvin Ongoro  \nField Engineer,  Safaricom.  \nP.O. Box 66827 00800 Nairobi \nPhone 0724619 217 \nkongoro@safaricom.co.ke  "
+    }
+  },
+  {
+    "job_id": "3b60bc73-0c5f-493e-a321-11e213baa393",
+    "status": "COMPLETED",
+    "filename": "2.pdf",
+    "result": {
+      "nom": "Ardra Prasad",
+      "email": "ardraprasad93@gmail.com",
+      "telephone": ["9891423551", "9650459770"],
+      "adresse": "Kg-3,146, Vikas Puri, New Delhi-110018",
+      "titre_poste": "Ingénieur civil",
+      "profil": "Jeune ingénieur civil cherchant un poste dans une entreprise en croissance dans le domaine de la construction et de la consultation en infrastructure",
+      "experience_professionnelle": [
+        {
+          "poste": "Fresher",
+          "entreprise": null,
+          "lieu": null,
+          "periode": null,
+          "description": "Aucune expérience professionnelle"
+        }
+      ],
+      "formation": [
+        {
+          "diplome": "B.Tech en génie civil",
+          "etablissement": "Sarabhai Institute of Science and Technology (CUSAT)",
+          "lieu": "Trivandrum",
+          "periode": "2011-2015",
+          "specialite": null
+        },
+        {
+          "diplome": "Higher Secondary Certificate (HSC)",
+          "etablissement": "Kerala Public School (CBSE)",
+          "lieu": "Vikas Puri, New Delhi",
+          "periode": "2009-2011",
+          "specialite": null
+        },
+        {
+          "diplome": "Secondary School Certificate (SSC)",
+          "etablissement": "Kerala Public School (CBSE)",
+          "lieu": "Vikas Puri, New Delhi",
+          "periode": "2005-2009",
+          "specialite": null
+        }
+      ],
+      "competences": {
+        "langages_programmation": ["C", "C++"],
+        "frameworks": [],
+        "outils": ["AutoCAD 2D", "STAAD Pro.", "MS Office"],
+        "bases_donnees": [],
+        "autres": []
+      },
+      "langues": [
+        { "langue": "Anglais", "niveau": null },
+        { "langue": "Hindi", "niveau": null },
+        { "langue": "Malayalam", "niveau": null }
+      ],
+      "certifications": [
+        { "nom": "AutoCAD 2012 Certified Professional", "organisme": null, "date": null }
+      ],
+      "projets": [
+        {
+          "nom": "Planning and designing of bus terminal cum commercial complex in East Fort (near Sree Padhmanabha Swami Temple), Trivandum",
+          "description": "Projet académique",
+          "technologies": []
+        },
+        {
+          "nom": "Performan ce of Zycosoil on the Pavements",
+          "description": "Séminaire académique",
+          "technologies": []
+        }
+      ],
+      "activites": ["Gardening", "Playing badminton and caroms", "Internet browsing"],
+      "reseaux_sociaux": { "linkedin": null, "github": null, "autres": null },
+      "texte_brut": "Curriculam Vitae  \n \n \nARDRA PRASAD  \nKg-3,146 \nVikas Puri \nNew D elhi-110018  \nPhone: 9891423551  , 9650459770  \nE-mail: ardraprasad93@gmail.com  \n \n \n \n OBJECTIVES  \nSeeking entry level positions in a growth oriented company in the field of the  \ninfrastructure construction and consulting  \nACADEMIC QUALIFICATION  \n \nDegree/ \nCertificates  University / Institutes  Passing \nYear  Result  \n(%) \nB.Tech in Civil \nEngineering  Sarabhai Institute of Science and \nTechnology (CUSAT ) , Trivan drum  2015  70.5 \n(til 7thsem;  \nlast year result \nawaiting)  \n \nHigher \nSecondary \nCertificate \n(HSC)  Kerala Public School  (CBSE), \nVikas Puri, New Delhi  2011  77 \nSecondary \nSchool \nCertificate \n(SSC)  Kerala Public School (CBSE)  , \nVikas Puri, New Delhi  2009  77  \n\n Resume: ARDRA  \n Page 2 | 8893246785   \nACADEMIC SEMINAR UNDERTAKEN  \n Topic: Performan ce of Zycosoil on the Pavements  \n \nACADEMIC PROJECT UNDERTAKEN   \n Project: Planning and designing of bus terminal cum commercial complex in \nEast Fort (near Sree Padhmanabha Swami Temple), Trivandum  \n \nPERSONALITY TRAITS  \n Hard working, punctual and responsible  \n Strong motivational and leadership skills  \n Excellent communication skills  \n Ability to perform under high pressure and against target deadlines  \n \nCOMPUTER KNOWLEDGE   \n AutoCAD 2D  \n STAAD Pro.  \n Programming language: C , C++  \n MS Office  \n \nCERTIFICATION  \nAutoCAD 2012 Certified Professional  \n \nACHIEVEMENTS  \n1. Best KHO -KHO player of my school  \n2. Performed dance in closing ceremony of Common Wealth Games 2011  \n \n Resume: ARDRA  \n Page 3 | ardraprasad93@gmail.com  HOBBIES  \n Gardening  \n Playing badminton and caroms  \n Internet browsing  \n \nEXPERIENCE  \nFresher  \nPERSONAL D ETAILS  \nName  : Ardra Prasad  \nFather’s name  : N.V Prasad  \nMother’s name  : Sunita Prasad  \nDate of Birth  : 23-12-1993  \nNationality  : India  \nSex : Female  \nMarit al Status  : Single  \nLanguage known  : English, Hind i, Malayalam   \n(speak, read and write)  \n \nDECLARATION  \nI declare that the information and facts stated here in are true and correct to the best of \nmy knowledge and belief . \n \n \n \n \n \n "
+    }
+  },
+  {
+    "job_id": "faa90b05-9f57-411e-95e5-4e316b24496a",
+    "status": "COMPLETED",
+    "filename": "3.pdf",
+    "result": {
+      "nom": "Satyam Richhariya",
+      "email": "satyamce@gmail.com",
+      "telephone": "+918375887854",
+      "adresse": "New Delhi, Inde",
+      "titre_poste": null,
+      "profil": "Jeune professionnel cherchant un poste dans le domaine du développement des ressources humaines",
+      "experience_professionnelle": [],
+      "formation": [
+        {
+          "diplome": "10th M.P Board",
+          "etablissement": null,
+          "lieu": "Bhopal",
+          "periode": null,
+          "specialite": null
+        },
+        {
+          "diplome": "10+2 M.P Board",
+          "etablissement": null,
+          "lieu": "Bhopal",
+          "periode": null,
+          "specialite": null
+        }
+      ],
+      "competences": {
+        "langages_programmation": [],
+        "frameworks": [],
+        "outils": [],
+        "bases_donnees": [],
+        "autres": [
+          "Honnête et innovant",
+          "Apprenant rapide",
+          "Ouvert et positif envers les commentaires",
+          "Bonnes compétences en networking",
+          "Focalisé et engagé pour l'achèvement efficace des tâches"
+        ]
+      },
+      "langues": [
+        { "langue": "Anglais", "niveau": null },
+        { "langue": "Hindi", "niveau": null }
+      ],
+      "certifications": [],
+      "projets": [],
+      "activites": [],
+      "reseaux_sociaux": { "linkedin": null, "github": null, "autres": null },
+      "texte_brut": "SATYAM RICHHARIYA\nContact No. +918375887854\nE-mail- satyamce@gmail.com\nCAREER OBJECTIVE:\nTo be a part of an organization that offers an excellent work culture to secure a challenging position to contribute and grow in \nthe area of human resource development.\nACADEMIC QUALIFICATION:\n10th M.P  Board, with 1st division from BHOPAL.\n10+2 M.P Board, with 1st division from BHOPAL.\nSTRENTH:\nHonest and innovative.\nQuick learner.\nOpen and positive toward feedback.\nGood networking skills.\nFocus & committed toward the effective completion of work.\nPERSONAL INFORMATION:\nName Satyam Richhariya\nFather's Name Mr. Mahesh Prasad\nLanguages Known English, Hindi\nResidential Address WZ 5D\\1 , New Mahavir Nagar, \nNew Delhi , 110058\nDECLARATION:\nI would be glad to provide any other information by you. I would appreciate an opportunity to meet hiring managers in your \norganization. This would enable me to explain what I have learned in academic so far & how I can apply my learning & \nknowledge to meet your requirements. Thank you for your kind attention & walking through my resume.\nDATE:\nPLACE: DELHI                                                                                                                                          Satyam Richhariya"
+    }
+  },
+  {
+    "job_id": "755311e7-2966-41d9-9186-a8858c9da583",
+    "status": "COMPLETED",
+    "filename": "4.pdf",
+    "result": {
+      "nom": "MOHAMMAD SALMAN ALI",
+      "email": "salman.ali19@gmail.com",
+      "telephone": "+91 7503729071",
+      "adresse": "H-533, 3 rd floor, DR Ambedkar Nagar Sec-5, Dakshinpuri, New Delhi-62",
+      "titre_poste": "Electronics & Instrumentation",
+      "profil": "A competent candidate with in-depth knowledge of Electronics & Control Instrumentation. Possess an analytical bent of mind and strong problem solving abilities.",
+      "experience_professionnelle": [],
+      "formation": [
+        {
+          "diplome": "B.Tech. in Instrumentation & Control",
+          "etablissement": "GGSIPU, Delhi",
+          "lieu": "Delhi",
+          "periode": "2014",
+          "specialite": null
+        },
+        {
+          "diplome": "Diploma in Electronics & communication",
+          "etablissement": "Signal Trainning School",
+          "lieu": "Delhi",
+          "periode": "2010",
+          "specialite": null
+        },
+        {
+          "diplome": "Grade 12",
+          "etablissement": "BSF sr sec residl school",
+          "lieu": "Darjeeling",
+          "periode": null,
+          "specialite": null
+        },
+        {
+          "diplome": "Grade 10",
+          "etablissement": "BSF sr sec residl school",
+          "lieu": "Darjeeling",
+          "periode": null,
+          "specialite": null
+        }
+      ],
+      "competences": {
+        "langages_programmation": ["MATLAB"],
+        "frameworks": [],
+        "outils": ["MS-Office", "win7", "AutoCAD 2010"],
+        "bases_donnees": [],
+        "autres": [
+          "pneumatics",
+          "hydraulics",
+          "PLC programming",
+          "SCADA",
+          "CNC maintenance & commissioning",
+          "AC servo drive"
+        ]
+      },
+      "langues": [
+        { "langue": "English", "niveau": null },
+        { "langue": "Hindi", "niveau": null }
+      ],
+      "certifications": [
+        {
+          "nom": "POST DIPLOMA IN INDUTRIAL AUTOMATION",
+          "organisme": "INDO-DANISH TOOL ROOM (Jamshedpur)",
+          "date": null
+        }
+      ],
+      "projets": [
+        {
+          "nom": "Solid state voltage regulator using semiconductors",
+          "description": null,
+          "technologies": ["semiconductors"]
+        },
+        {
+          "nom": "Automatic Vehicle Number plate Recognisation system using MATLAB",
+          "description": null,
+          "technologies": ["MATLAB"]
+        },
+        {
+          "nom": "Automatic Vehicle Number Plate Based Toll Collection System",
+          "description": null,
+          "technologies": []
+        }
+      ],
+      "activites": [
+        "vollyball contests",
+        "function organizing student committee",
+        "group discussion",
+        "Deputy Hostel captain",
+        "hostel captain"
+      ],
+      "reseaux_sociaux": { "linkedin": null, "github": null, "autres": null },
+      "texte_brut": "MOHAMMAD SALMAN ALI\nMobile phone: (+91)7503729071 ~ e-Mail:salman.ali19@gmail.com\nSeeking assignments in the field of Electronics  & Instrumentation in reputed organization.\nSYNOPSIS\n A competent  candidate  with  in-depth  knowledge  of  Electronics  &  Control  Instrumentation.  Possess  an\nanalytical bent of mind and strong problem solving abilities. B.Tech (ice) for challenging projects and attaining\nprofessional excellence.\nSCHOLASTICS\nB.Tech. in Instrumentation & Control  from GGSIPU, Delhi in (2014).\nDiploma in Electronics & communication from Signal Trainning School , delhi  in (2010)\nGrade 12 from BSF sr sec residl school , Darjeeling \nGrade 10 from BSF sr sec residl school , Darjeeling \nWell versed with MS-Office /win7. \nCERTIFICATIONS\nPOST DIPLOMA IN INDUTRIAL AUTOMATION from INDO-DANISH TOOL ROOM (Jamshedpur)\nAutomation with pneumatics\nAutomation with hydraulics\nAdvance PLC programming with SCADA\nCNC maintenance & commissioning\nBasics of CNC turning\nBasics of CNC milling\nAC servo drive\nAutoCAD 2010(electrical)\n     \n         \n                                                  PROJECTS\nDIPLOMA:\nSolid state voltage regulator using semiconductors.\nB.TECH\n  Automatic Vehicle Number plate Recognisation system using MATLAB (minor project)\n  Automatic Vehicle Number Plate Based Toll Collection System (major project)\nTRANNING & VISITS:\n6 week training in INDIAN RAILWAYS ,Tughlakabad (delhi) in electrical wing.\nVisited ALL INDIA POLICE NETWORK SYSTEM at POLNET,sirifort (delhi)\nVisited ITC LTD,munger\n6 months post diploma industrial automation tranning at IDTR (M.S.M.E),Jamshedpur   \n  EXTRA CO-CURRICULAR ACTIVITIES\nTook part in vollyball contests.\nMember of function organizing student committee.\nTook part in group discussion at college level.\nServed as Deputy Hostel captain(X) & hostel captain (XII)  at school.\nKEY STRENGTH\nHard working, Discipline & Punctual\nGood Listener & Self Motivated\nSincerity Towards Goal\nPERSONAL DOSSIER\nFather’s Name :late MD Irfan\nFather’s Occupation :Defence Service.\nMother’s Name                                                               :                       Talat Perween\nDate of Birth :14th august.,1988.\nMarital Status :Unmarried\nLanguages Known :English, Hindi.\nAlternate E-Mail :ali_salman_143@yahoo.com\nPresent Address :H-533, 3 rd floor\nDR Ambedkar Nagar Sec-5.\n                                                                                                            Dakshinpuri,Newdelhi-62\nDECLAIRATION:\nI hereby declare that the information furnished above is true to the best of my knowledge .\nDate:     /       /\n      Place: Delhi                               MD SALMAN ALI"
+    }
+  },
+    {
+  "job_id": "acb9be20-ae46-4da0-ae56-ab24b3817b8a",
+  "status": "COMPLETED",
+  "filename": "5.pdf",
+  "result": {
+    "nom": "Viren V. Timbadiya",
+    "email": "viren0312@gmail.com",
+    "telephone": "+91 9909198882",
+    "adresse": "Surat, Gujarat, INDIA",
+    "titre_poste": "Eligible and Suitable Post",
+    "profil": "Jeune, dynamique et enthousiaste diplômé en pharmacie avec une spécialisation en marketing",
+    "experience_professionnelle": [
+      {
+        "poste": "Product Specialist",
+        "entreprise": "Johnson & Johnson Medical (JJHS – Project handling by Medi Transcare Pvt Ltd)",
+        "lieu": "Rajkot, Saurastra et Kutchh Region, Gujarat",
+        "periode": "Août 2011 - Mai 2014 (2 ans et 10 mois)",
+        "description": "Développement du marché pour les produits ASP, formation des professionnels de la santé, promotion et vente de produits, représentation de l'entreprise lors d'événements et conférences, gestion de comptes clés, analyse des ventes et planification de la stratégie commerciale"
+      },
+      {
+        "poste": "Professional Service Representative",
+        "entreprise": "MsGlobus Remedies Ltd",
+        "lieu": "Rajkot, Jamnagar, Jam-Khambhaliya, Morbi, Gondal",
+        "periode": "Mai 2007 - Septembre 2008 (1 an et 5 mois)",
+        "description": "Visites chez les médecins, génération de business, disponibilité des produits, prise de commandes et analyse des ventes, promotion de nouveaux produits et fourniture d'informations techniques aux médecins"
+      }
+    ],
+    "formation": [
+      {
+        "diplome": "Diplôme en pharmacie",
+        "etablissement": "Saurashtra University",
+        "lieu": "Gujarat",
+        "periode": null,
+        "specialite": null
+      },
+      {
+        "diplome": "MBA avec spécialisation en marketing",
+        "etablissement": "Gujarat Technical University",
+        "lieu": "Gujarat",
+        "periode": "Jusqu'au 30 mai 2015",
+        "specialite": "Marketing"
+      }
+    ],
+    "competences": {
+      "langages_programmation": [],
+      "frameworks": [],
+      "outils": [],
+      "bases_donnees": [],
+      "autres": [
+        "Infection prévention",
+        "Gestion de comptes clés",
+        "Analyse des ventes",
+        "Planification de la stratégie commerciale"
+      ]
+    },
+    "langues": [
+      {
+        "langue": "Gujarati",
+        "niveau": null
+      },
+      {
+        "langue": "Hindi",
+        "niveau": null
+      },
+      {
+        "langue": "Anglais",
+        "niveau": null
+      }
+    ],
+    "certifications": [
+      {
+        "nom": "Best PS of the Year 2012",
+        "organisme": "Johnson & Johnson Medical",
+        "date": "2012"
+      },
+      {
+        "nom": "Best Performer of the Year 2012",
+        "organisme": "Johnson & Johnson Medical",
+        "date": "2012"
+      },
+      {
+        "nom": "Microshield Champ (Focus Product) of the year 2012",
+        "organisme": "Johnson & Johnson Medical",
+        "date": "2012"
+      },
+      {
+        "nom": "Focus Product Smraat of the year 2013",
+        "organisme": "Johnson & Johnson Medical",
+        "date": "2013"
+      },
+      {
+        "nom": "Best Performer of the year 2013",
+        "organisme": "Johnson & Johnson Medical",
+        "date": "2013"
+      }
+    ],
+    "projets": [],
+    "activites": [],
+    "reseaux_sociaux": {
+      "linkedin": null,
+      "github": null,
+      "autres": null
+    },
+    "texte_brut": "                                                                                             VIREN V. TIMBADIYA\n                                                                                             B.Pharm , MBA\n                                                                                           L/401 – Vrajdarshan Residency,\n                                                                                           Vraj Chowk, Simada,\n                                                                                           Surat – 395010\n                                                                                           Gujarat, INDIA\n                                                                                E-Mail :- viren0312@gmail.com\n                                                                                        M :- (+91)(9909198882)\n                             SUBJECT :- Application for the post of   Eligible and Suitable Post.\n Respected Sir,\n                       \n                        With references to some reliable sources, I have come to know that there \nis a requirement of qualified person at your company. I would like to introduce myself as \na young, dynamic and enthusiastic Pharmacy Graduate with MBA in Marketing \nSpecialization. I would like to venture with this application for a post suitable to my \nqualification.\n                        If you give me an opportunity for this requirement, I will give you full \nsatisfactory work what so ever may be allotted to me. I will try my best of breath.\n                        My resume is attached with this application for your kind consideration \nand sympathetic.\n                       Thanking your anticipation and waiting for your favorable response.\n     \n                                                                                                        Your faithfully,\n                                                                                       \n                                                                                                        ( Viren V. Timbadiya )\nMr. VIREN V. TIMBADIYA\nL/401 – VrajDarshan Residency,\nVraj Chowk, Simada,\nSurat – 395010\nGujarat, INDIA\nM - (+91)(9909198882)\nE Mail – viren0312@gmail.com\nCAREER OBJECTIVE :-\n                                           To gain expertise in the field of PHARMACEUTICAL \nSCINCE, Hospital & Healthcare and to acquire vast experience in practical applications \nof the skill learnt.\n                                           I would like to achieve a very good professional status in my \nfield of work. I want to work for company where I can best utilize my skills and \nknowledge. A company, which require goal oriented people and Development Oriented \nPeople having good communication skills and best to learn everyday.\nWORKING EXPERIENCE :-\nEMPLOYER - Johnson & Johnson Medical\n  (JJHS – Project handling by Medi Transcare Pvt Ltd)\nDesignation -  Product Specialist\nHead Quarter – Rajkot and also taking care of Whole Surastra & Kutchh Region\nFrom – August 2011 to May 2014 (2 Years and 10 Month)\nRoles & Responsibilities:\nI was responsible for developing market share for ASP (Advance Sterilization \nProduct) – a division of Johnson & Johnson Medical in whole Saurastra and \nKutchh Region ( Gujarat ) dealing with infection prevention range of products , \nprovide training to health care professionals like Nursing staff and Hospital staff \non Infection Prevention practices and to promote and sell products to healthcare \nprofessionals.\nRepresenting JJHS (ASP) in events and conference and activities like Nurses \nForum, In Clinic Service program, Surgeon Forum in my territory to engage \ncustomer for building customer loyalty and increase brand awareness.\nProvide customers with innovative service arrangements and consultancy to build \nand enhance customer loyalty.\nSuccessfully deliver positive outcomes on account rate contracts and negotiations.\nRate Contract and price negotiation with hospital management for ASP portfolio.\nKey account management.\nDriving primary and secondary numbers.\nAnalysis of monthly sales statement and making sales plan accordingly\nMarket development initiatives.\nPlanning & Executing marketing activities\nSupport for new product launches.\nCreating brand awareness.\nChannel partner management\nAWARD ACHIEVEMENT :\n2012\n1)I Have Been Awarded By Best PS of the Year 2012 in West Zone\n2)I have Been Awarded By Best Performer of the Year 2012 in West \nZone\n3) I Have Been Awarded By Microshield Champ (Focus Product) of \nthe year 2012 in West Zone\n2013\n1)  I Have Been Awarded By Focus Product Smraat of the year 2013 - \nINDIA Level\n2)  I Have Been Awarded By Best Performer of the year 2013 -  INDIA \nLevel\nEMPLOYER – MsGlobus Remedies Ltd\nDesignation -  Professional Service Representative\nHead Quarter – Rajkot, Ex HQ – Jamnagar, Jam-Khambhaliya, Morbi, Gondal.\nFrom – May 2007 to September 2008 (1 Years and 05 Month)\n Roles & Responsibilities:\nResponsible for Doctor’s Visit and Generating Business from them\nResponsible for availability of all products at all retail counters\nResponsible for taking orders and monthly sales statement from the distributors\nTaking POB from all retail counter to increase sales\nNew product promotion and establish the new products and giving technical \ninformation to the doctors\nEDUCATION QUALIFICATION :-\n \nI have passed my Diploma Pharmacy and Degree Pharmacy with Second Class \nfrom SAURASTRA UNIVERSITY.\nI have been doing MBA with marketing specialization from Gujarat Technical \nUniversity (MBA is going to end on 30th May 2015).\nPERSONAL PROFILE :-\n         √     NAME                                Viren Timbadiya\n         √     BIRTH DATE                    03th june 1988\n         √     MARITAL STATUS         Single\n         √     GENDER                           Male\n         √     LANGUAGE KNOWN     Gujarati, Hindi, English.\n         √     NATIONALITY                Indian\n         √     COMPUTER SKILL         Basic, Internet"
+  }
+},
+  {
+    "job_id": "a9a1410f-e1bf-478a-889f-05df65601969",
+    "status": "COMPLETED",
+    "filename": "6.pdf",
+    "result": {
+      "nom": "Ayush Pandey",
+      "email": "shub.pandey7@yahoo.in",
+      "telephone": ["+91-8765599273", "+91-8115031253"],
+      "adresse": {
+        "actuelle": "Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh - 208005 INDIA",
+        "permanente": "Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh - 208005 INDIA"
+      },
+      "titre_poste": "Design & Development Engineer",
+      "profil": "Ingénieur mécanique avec expérience dans la conception et le développement de produits, la simulation de casting et l'analyse de finite éléments",
+      "experience_professionnelle": [
+        {
+          "poste": "Design & Development Engineer",
+          "entreprise": "Frontier Alloy Steels Ltd.",
+          "lieu": "Kanpur, U.P-INDIA",
+          "periode": "Juin 2013 - Présent",
+          "description": "Conception et développement de produits, simulation de casting, analyse de finite éléments, inspection de produits, analyse de défauts, planification de processus, etc."
+        }
+      ],
+      "formation": [
+        {
+          "diplome": "Bachelor en ingénierie mécanique",
+          "etablissement": "Seth Sriniwas Agarwal Institute of Engineering & Technology (U.P.T.U)",
+          "lieu": "Kanpur",
+          "periode": "2013",
+          "specialite": null
+        },
+        {
+          "diplome": "XIIth standard",
+          "etablissement": "Sardar Patel Inter College",
+          "lieu": "Kanpur",
+          "periode": "2009",
+          "specialite": null
+        },
+        {
+          "diplome": "Xth standard",
+          "etablissement": "Ram Krishana Mission Higher Secondary School",
+          "lieu": "Kanpur",
+          "periode": "2007",
+          "specialite": null
+        },
+        {
+          "diplome": "Diplôme en informatique",
+          "etablissement": null,
+          "lieu": null,
+          "periode": null,
+          "specialite": null
+        }
+      ],
+      "competences": {
+        "langages_programmation": [],
+        "frameworks": [],
+        "outils": [
+          "CATIA",
+          "ProCAST",
+          "UG-NX",
+          "Solid-Works",
+          "ANSYS",
+          "SolidCAM",
+          "AutoCAD",
+          "AviCAD"
+        ],
+        "bases_donnees": [],
+        "autres": [
+          "Conception assistée par ordinateur",
+          "Simulation de casting",
+          "Analyse de finite éléments"
+        ]
+      },
+      "langues": [
+        { "langue": "Anglais", "niveau": null },
+        { "langue": "Hindi", "niveau": null }
+      ],
+      "certifications": [],
+      "projets": [
+        {
+          "nom": "Coupler/Knuckle",
+          "description": "Conception et développement de composants pour wagons",
+          "technologies": ["CATIA", "ProCAST", "ANSYS"]
+        },
+        {
+          "nom": "Draft Gear SL-76",
+          "description": "Conception et développement de composants pour wagons",
+          "technologies": ["CATIA", "ProCAST", "ANSYS"]
+        },
+        {
+          "nom": "AUTOMATED FLEXIALBE TRANSFER LINE",
+          "description": "Conception et développement d'une ligne de transfert flexible automatisée",
+          "technologies": ["CATIA", "ProCAST", "ANSYS"]
+        },
+        {
+          "nom": "Coach Coupler with Balanced Draft Gear",
+          "description": "Conception et développement d'un coupler de coach avec un système de draft gear équilibré",
+          "technologies": ["CATIA", "ProCAST", "ANSYS"]
+        }
+      ],
+      "activites": ["Sound Engineering", "Travelling", "Singing"],
+      "reseaux_sociaux": { "linkedin": null, "github": null, "autres": null },
+      "informations_supplementaires": {
+        "numero_passeport": "M8103020",
+        "lieu_delivrance_passeport": "Lucknow",
+        "date_expiration_passeport": "30/03/2025",
+        "nom_pere": "Mr. Bal Krishna Pandey",
+        "date_naissance": "26 octobre 1992",
+        "lieu_naissance": "Kanpur, U.P, Inde",
+        "etat_civil": "Célibataire"
+      },
+      "texte_brut": "Curriculum Vitae\nAyush Pandey\nCurrent Address: Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh -\n208005 INDIA.\nPermanent Address:  Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh -\n208005 INDIA.\nPassport No.: M8103020                                           Place of Issue: Lucknow\nExpiry Date     :   30/03/2025\n shub.pandey7@yahoo.in\n+91-8765599273\n+91-8115031253\nObjective:\nChallenging and rewarding suitable position in a growth-oriented organization, this offers diverse job responsibility in\nMechanical Engineering, New Product Introduction and will fully utilize my technical and managerial skills.\nEducation Qualification:\nBachelor in Mechanical Engineering, Seth Sriniwas Agarwal Institute of Engineering & Technology (U.P.T.U) ,\nKanpur 2013\n            Awarded – (71.7%) First Class\nCompleted XIIth standard in the year 2009 from Sardar Patel Inter College , Kanpur (U.P Board)\nAwarded – (64.5%) First Class\nCompleted  Xth  standard in the year 2007 from  Ram Krishana Mission Higher Secondary School , Kanpur\n(U.P Board)\nAwarded – (71%) First Class\nEmployment History:\nFrontier Alloy Steels Ltd., Kanpur, U.P-INDIA\nDesign & Development Engineer in D&D Deptt., June 2013- Present\nUnderstand and Study the complete component drawings.\nDeveloping 3D Modelling and 2D drawings (with GD&T) of component and pattern.\nFinite Element Analysis for stress, strain and deformation analysis with the help of ANSYS software.\nCasting Simulation to solve methoding and find out defects like shrinkage through ProCAST software before \nproduction.\nReverse Engineering Process.\nMachining inspection.\nInspection of the products.\nDefect analysis and then implement the ways to minimize present defect within short time.\nProcess planning & execution.\nTo lead the shop floor as per requirement. (When products are under development Deptt.)\nMaintain all the records as per international standards.\nTo develop different types of components. \nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n1 of 3\nSpecial Purpose Machine to remove burs from sharp corner edges after machining.\nSoftware Skill: Having Strong command on below given software for computer aided designing.\nCATIA* for 3D Modeling (Part/Assembly) and Drafting both.\nProCAST* for Casting Simulation to detect shrinkage, air entrapment & molten metal flow.\nUG-NX* for 3D Modeling (Part/Assembly), Drafting & further analysis.\nSolid-Works* for 3D Modeling (Part/Assembly/Drafting).\nANSYS* knowledge for Finite Element Analysis (Structural Analysis).\nSolidCAM* basic knowledge for machining.\nAutoCAD*, AviCAD* for Drafting.\nReverse Engineering.\nDiploma in computer application.                                                                       \nTechnical Skill:\nExcellent Skills in Designing (2D Drawings & 3D models).\nExcellent Skills in Casting Manufacturing Process.\nPipe Designing\nReverse Engineering\nComputer Aided Designing\nGood presenter.\nPlant layout design & development\nProcess Planning, Facility planning & documentations\nProject management, risk management, lesson learning and implementation\nMachine Specification and finalization \nSummer Internship:\nSummer internship in  POWER GRID CORPORATION OF INDIA LIMITED of one month in 2011.\nSummer internship in  P.W.D of one month in 2012.\nSummer internship in  FRONTIER SPRING PVT LTD. on topic Manufacturing of Hot Coiled Helical \nSprings of one month in 2012 .\nMajor Projects:\nCurrent industrial project on  “Coupler/Knuckle”, which are also using in wagons (Industrial Project, \nSep-2014) (5 Team Members)\nRole: In this project I did all the designing & developing part of components such as drafting, 3D \nmodeling, Casting Simulation for defect free casting, Quality proof casting & Documentation. \nIndustrial Project on “ Draft Gear SL-76”,  which are using in wagons (Industrial Project, Nov-2013).\nRole: In this project I lead the designing portion for this product. (5 Team Members)\nAUTOMATED FLEXIALBE TRANSFER LINE (College Project, March-2013)\nRole: In this project I completed all the designing part such as 2D-Drawings, 3D-Modeling.                     \n(3 Team Members)\nRunning Project- Coach Coupler with Balanced Draft Gear .\nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n2 of 3\nBalanced Draft Gear is such type of shock absorber, who sucks the load in buff mode, and when the draw \nmode starts, it releases the absorber energy. i.e. It works on both draw and buff mode. Using in LHB \nCoaches. (7 Team Members)\nPersonal:\nFather’s Name    :    Mr. Bal Krishna Pandey\nDate of Birth          : 26 October 1992\nPlace of Birth         : Kanpur, U.P, India\nMarital Status        : Unmarried\nInterests                  : Sound Engineering, Travelling, Singing\nLanguages:      \n \nEnglish \nHindi\nSocial Responsibility:  Eco friendly practices.\nStrength:\nConfidence\nGood Communication\nPositive Attitude\nGood Listener & Good Speaker\nAbility to established understanding in between team members for better future of both employees and organisation.\nPrinciples:\nHonest & Hard Working\nDeclaration:\nI hereby declare that all the information mentioned above is true of my knowledge and I’ll work with full dedication and\nwill help in raising the company.\nDate: 16/May/2015\nPlace: Kanpur-U.P                                                                                  (AYUSH PANDEY)\nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n3 of 3\nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n4 of 3"
+    }},
+    {
+  "job_id": "0ede554f-14db-4b07-b1cd-555426091872",
+  "status": "COMPLETED",
+  "filename": "7.pdf",
+  "result": {
+    "nom": "Alamdar .S. Sayyed",
+    "email": "alamdar1710@gmail.com",
+    "telephone": "+91 8976297830",
+    "adresse": "New mill road, kurla (West), Mumbai 400070",
+    "titre_poste": "Quality Control et Management",
+    "profil": "Je suis un ingénieur mécanique avec une expérience dans la qualité et la gestion, je cherche un poste qui correspond à mes compétences et à mes connaissances.",
+    "experience_professionnelle": [
+      {
+        "poste": "Quality Control Inspector (Trainee)",
+        "entreprise": "OM ENGINEERS (LARSEN AND TOUBRO)",
+        "lieu": "Mumbai",
+        "periode": "Août 2014 - Janvier 2015",
+        "description": "J'ai acquis une expérience pratique dans l'inspection de composants de machinerie et de fabrication."
+      },
+      {
+        "poste": "News Collector",
+        "entreprise": "SAHAFAT NEWSPAPER",
+        "lieu": "Mumbai",
+        "periode": "Février 2015 - Mars 2015",
+        "description": "J'ai acquis une expérience pratique dans la collecte de nouvelles et la photographie."
+      }
+    ],
+    "formation": [
+      {
+        "diplome": "S.S.C",
+        "etablissement": "Mumbai Board",
+        "lieu": "Mumbai",
+        "periode": null,
+        "specialite": null
+      },
+      {
+        "diplome": "H.S.C",
+        "etablissement": "Maharashtra Board",
+        "lieu": "Mumbai",
+        "periode": null,
+        "specialite": null
+      },
+      {
+        "diplome": "Bachelors of Engineering en Mécanique",
+        "etablissement": "Pune University",
+        "lieu": "Pune",
+        "periode": null,
+        "specialite": null
+      }
+    ],
+    "competences": {
+      "langages_programmation": [],
+      "frameworks": [],
+      "outils": [
+        "Pro-E",
+        "Catia",
+        "Windows 98/2000/XP/WIN7",
+        "MS OFFICE"
+      ],
+      "bases_donnees": [],
+      "autres": [
+        "API spec materials",
+        "Pipe Sizes, fittings, flanges and gaskets",
+        "NDT procedures and methods",
+        "welding process and methods"
+      ]
+    },
+    "langues": [
+      {
+        "langue": "Anglais",
+        "niveau": null
+      },
+      {
+        "langue": "Marathi",
+        "niveau": null
+      },
+      {
+        "langue": "Hindi",
+        "niveau": null
+      },
+      {
+        "langue": "Urdu",
+        "niveau": null
+      }
+    ],
+    "certifications": [],
+    "projets": [
+      {
+        "nom": "A.C OPERATION USING SUSPENSION SYSTEM",
+        "description": "Le but de ce projet est de faire utiliser les vibrations et les énergies inutilisées des suspensions des véhicules pour faire fonctionner la climatisation de l'automobile.",
+        "technologies": [
+          "Pro-E",
+          "Catia"
+        ]
+      }
+    ],
+    "activites": [
+      "Football",
+      "Cricket",
+      "Listening songs"
+    ],
+    "reseaux_sociaux": {
+      "linkedin": null,
+      "github": null,
+      "autres": null
+    },
+    "informations_personnelles": {
+      "date_de_naissance": "17 octobre 1990",
+      "nationalite": "Indienne"
+    },
+    "realisations": [
+      {
+        "nom": "Médaille d'or et d'argent en sprint racing",
+        "description": "J'ai reçu une médaille d'or et d'argent en sprint racing à l'école."
+      },
+      {
+        "nom": "Deuxième place en projet scientifique",
+        "description": "J'ai obtenu la deuxième place en projet scientifique en 8e standard à l'école."
+      }
+    ],
+    "texte_brut": "Alamdar .S. Sayyed                                 \nAddress:  New mill road, kurla (West), Mumbai 400070.\nEmail:alamdar1710@gmail.com\nCell: +91 8976297830\nOBJECTIVE\nTo acquire a position more suited to my skills and capabilities. I intend to pursue a deep rooted \ncareer in Quality control and management related prospectus suited to my knowledge criteria. \nEndeavor to make the best use of my Skill sets/Potential to benefit the Organization.\nEDUCATIONAL QUALIFICATION\nPassed S.S.C from Mumbai Board (81.06%)\nPassed H.S.C from Maharashtra Board (78.67%)\nBachelors of Engineering in Mechanical from Pune University (59.27%)\n \nFINAL YEAR PROJECT\nProject Title: “A.C OPERATION USING SUSPENSION SYSTEM”\nDescription:\nThe purpose of this project, is to make automobiles use the unused vibrations and energies  \nof the suspensions of the vehicles to run the air condition of the automobile.\nThis system reduces the vehicle dependence on fuel and thus reduces fuel consumption.\nThe system also helps in reducing the pollution which is caused due to emissions emitted due to\nconditioning system.\nSoftware used: Pro-E, Catia.\nRole: Team Head\nResponsibilities:  Collected information from various service centres about this project and also solved\nthe different complicated problems.\nINTERNSHIP& WORK EXPERIENCE\nCompany Name : OM ENGINEERS (LARSEN AND TOUBRO)\nWorking Period :AUGUST 2014 TO JANUARY2015\nDesignation : QUALITY CONTROL INSPECTOR AS TRAINEE.\nExperience : Hands on experience of inspection of machining and fabrication \ncomponents.\nCompany Name        : SAHAFAT NEWSPAPER.\nWorking Period         : FEBRUARY 2015 TO MARCH 2015.\nDesignation              : NEWS COLLECTOR FOR L WARD.\nExperience               : Hands on experience of photography and sending pictures of latest \ndevelopments.\nTECHNICAL PROFICIENCY\nDesigning Software known- Pro-E, Catia.\nPlatform- Windows 98/2000/XP/WIN7, MS OFFICE.\nTECHNICAL SKILLS\nHave exposure to relevant International Codes and Standards (ASTM, ASME and API).\nKnowledge of API spec materials.\nKnowledge of Pipe Sizes, fittings, flanges and gaskets to be used.\nGood knowledge of NDT procedures and methods.\nReading of drawings and layouts.\nGood exposure to various welding process and methods.\nSTRENGHTS\nCan work up to 8-10 hrs. At a stretch.\nGood communication skills.\nGrasping Power.\nPunctual, Disciplined.\nGood listener, Observer and leadership skills.\nCan lead an organization in the best and positive way.\nHas well-spoken attitude to motivate and inspire people in the organization.\nACHIEVEMENTS\n●Received gold and silver medal in sprint racing at school level.\n●Came 2nd in science project in 8th standard at school level.\n●Represented my school at Ward level (L-ward) in sports.\nEXTRA CURRILUCAR ACTIVITIES\nWas an active member of college football team\nArranged and Organized INDUSTRIAL VISIT  for Mechanical department in second year.\nROBOTIC SOCCER team member for TECH-VIBGYOR 2011-2012. \nPERSONAL INFORMATION\n●Date of birth :17th October, 1990\n●Nationality : Indian\n●Languages known : English, Marathi and Hindi, Urdu.\n●Hobbies : Cricket, Football, Listening songs.\nI hereby declare that all the information furnished above is true to best of my knowledge and belief.\nDate: -\n SAYYED ALAMDAR HUSAIN."
+  }
+},
+{
+  "job_id": "200ff03a-e2ab-499e-a9b4-0e912e83ba15",
+  "status": "COMPLETED",
+  "filename": "8.pdf",
+  "result": {
+    "nom": "Ranjith Kumar. K",
+    "email": "ranji90kumar@gmail.com",
+    "telephone": [
+      "9884895521",
+      "8220049406"
+    ],
+    "adresse": "No. 6, Periyar St, Senguttuvan Nagar, Menambedu, Ambattur, Chennai - 600053",
+    "titre_poste": "Customer Relationship Manager",
+    "profil": "To pursue a challenging and exciting career, where I can leverage my skills to grow along with the company while being resourceful, innovative and flexible",
+    "experience_professionnelle": [
+      {
+        "poste": "Customer Relationship Manager",
+        "entreprise": "Pelican Insurance Broking Pvt. Ltd.",
+        "lieu": "Chennai",
+        "periode": "Oct 2014 - Till Date",
+        "description": "Manage all aspects of the insurance transaction by advising the client, arranging and invoicing the policy, and facilitating claims. Provide consumers with choice in the marketplace, since they usually sell the insurance products of more than one company. Identify the exposure to risk that consumers face and protect them from that exposure. Service the portfolios of existing clients and work to bring new clients on board. Help consumers deal with loss by ensuring the claims process moves as quickly and efficiently as possible. Prepare reports, maintains records and keeps track of a client's changing needs by maintaining relationships"
+      },
+      {
+        "poste": "Relationship Manager",
+        "entreprise": "FutuRisk Insurance Broking Pvt. Ltd.",
+        "lieu": "Chennai",
+        "periode": "April 2013 - Sep 2014",
+        "description": null
+      },
+      {
+        "poste": "Senior Sales Executive Officer",
+        "entreprise": "Cholamandalam Ms General Insurance Co. Ltd.",
+        "lieu": "Chennai",
+        "periode": "May 2011 - Mar 2013",
+        "description": null
+      }
+    ],
+    "formation": [
+      {
+        "diplome": "B.A. Economics",
+        "etablissement": "D.G.Vaishnav College",
+        "lieu": "Chennai",
+        "periode": "2008-2011",
+        "specialite": null
+      },
+      {
+        "diplome": "HSC",
+        "etablissement": "Sethu Bhaskara.Mat. Hr. Sec. School",
+        "lieu": "Chennai",
+        "periode": "2008",
+        "specialite": null
+      },
+      {
+        "diplome": "SSLC",
+        "etablissement": "Ebenezer marcus mat. Hr. sec. school",
+        "lieu": "Chennai",
+        "periode": "2006",
+        "specialite": null
+      }
+    ],
+    "competences": {
+      "langages_programmation": [
+        "Oracle",
+        "HTML"
+      ],
+      "frameworks": [],
+      "outils": [
+        "Ms Office",
+        "Tally 9.0",
+        "Systat (System Statistics)",
+        "TORA"
+      ],
+      "bases_donnees": [],
+      "autres": [
+        "Statistical Analysis and Graphics",
+        "Tools for Operational Research & Analyst"
+      ]
+    },
+    "langues": [
+      {
+        "langue": "English",
+        "niveau": null
+      },
+      {
+        "langue": "Tamil",
+        "niveau": null
+      }
+    ],
+    "certifications": [],
+    "projets": [],
+    "activites": [
+      "Attended sales training programs in life insurance and general Insurance"
+    ],
+    "reseaux_sociaux": {
+      "linkedin": null,
+      "github": null,
+      "autres": null
+    },
+    "texte_brut": "                          \nResume  \n \nRanjith Kumar. K                                             Mail Id:  ranji90kumar@gmail.com                    \nNo. 6, Periyar St,                                                                       Mobile  No.9884895521  \nSenguttuvan Nagar,                                                                                       8220049406 .                       \nMenambed u, Ambattur,  \nChennai  - 600053 .                                                                    \n \nObjective:  \n               To pursue a challenging and an e xciting career , where I can leverage my skills to grow along \nwith the company while being resourceful, innovative and flexible . \nEducation al Qualification : \nCOURSE  INSTITUTION / \nUNIVERSITY  YEAR  OF \nPASSING  PERCENTAGE OF \nMARKS OBTAINED  \nB.A. ECONOMICS  D.G.Vaishnav College , \nChennai  2008 -2011  58.5%  \nHSC  Sethu Bhaskara.Mat. Hr. \nSec. School , Chennai  2008  72.5%  \nSSLC  Ebenezer marcus mat. Hr. \nsec. school , Chennai  2006  57.5%  \n \nComputer literacy:  \n Account    :  Ms Office, Tally 9.0 \n Languages    :  Oracle, HTML  \n Systat (System Statistics)  :  Statistical Analysis and Graphics . \n TORA     :   Tools for Operational  Research & Analyst  \n \nWork Experience:  \n Working  as a Customer Relationship Manager  in Pelican Insurance Broking Pvt. \nltd. ( Oct 2014 – Till Date ).  \n Worked as Relationship Manager  at FutuRisk  Insurance  Broking Pvt . Ltd.  (April  \n2013-  sep 2014 ). \n Worked as Senior  Sales Executive Officer  at Cholamandalam Ms General Insurance \nCo. Ltd.  ( May 2011 - Mar 2013  ). \n\n                          \nJob Responsibilities:  \n Manage all aspects of the insurance transaction by advising the client, arranging and invoicing \nthe policy, and facilitating claims.  \n Provide consumers with choice in the  marketplace, since they usually sell the insurance products \nof more than one company.  \n Identify the exposure to risk that consumers face and protect them from that exposure.  \n Service the portfolios of existing clients an d work to bring new clients on board.  \n Help consumers deal with loss by ensuring the claims  process  moves as quickly and efficiently \nas possible.  \n Prepare reports, maintains records and keeps track of a client's changing needs by maintaining \nrelationships . \nActivities:   \n Attended sales training programs in life insurance and general Insurance.  \nPersonal Data : \n Nam e                         :  Ranjith Kumar . K \n Date of Birth              :  29-07-1990  \n Gender                       :  Male  \n Father name               :  Kanniappan. K  \n Occupation                :  Carpenter.  \n Nationality                :  Indian . \n Religion   : Hindu  \n Languages known     :  Read   write   Speak  \n                                     English    English   English  \n                                     Tamil   Tamil    Tamil  \n Marital Status            :  Single . \nDeclaration : \n I hereby declare that all the information given above is true, complete and correct and to \nthe best of my knowledge and belief.  \nPlace : Chennai                               \nDate:                                                                                                         RANJITH  KUMAR .K \n "
+  }
+},
+
+{
+  "job_id": "a8db82a1-eb00-4995-98a3-569b8cb7a010",
+  "status": "COMPLETED",
+  "filename": "9.pdf",
+  "result": {
+    "nom": "Moumita Roy",
+    "email": "rmoumita03@gmail.com",
+    "telephone": "7874038946",
+    "adresse": "C-2, Ground Floor, Ashoknagar, Nr. Ami Society, Diwalipura, Baroda-390015",
+    "titre_poste": null,
+    "profil": "To bring to your organization enthusiasm, dedication, responsibility, and good work ethic, combined with a desire to utilize my skills and to achieve success through hard work.",
+    "experience_professionnelle": [
+      {
+        "poste": "Account Assistant",
+        "entreprise": "Orion Education Pvt Ltd",
+        "lieu": null,
+        "periode": "August 2012 - Till Now",
+        "description": "Making Receipts & Vouchers, Handling Day to Day cash and all bank transaction, All audit work and filling return, Monthly Salary distribution, Maintaining MIS, Making Profit statement after analyzing data, Making Debtors billing sheet and coordinate with them, Maintained an effective system for analyzing and reporting on operating and capital expenditure, Dealt with a turnover of 1 crore, Maintaining records, Recruiting & HR roles i.e taking interviews, deciding salary."
+      }
+    ],
+    "formation": [
+      {
+        "diplome": "MBA",
+        "etablissement": "Swami Vivekanand University",
+        "lieu": null,
+        "periode": null,
+        "specialite": null
+      },
+      {
+        "diplome": "B.Com",
+        "etablissement": "M.S. University",
+        "lieu": null,
+        "periode": "2010-2012",
+        "specialite": null
+      },
+      {
+        "diplome": "H.S.C.",
+        "etablissement": "G.S.H.E.B",
+        "lieu": null,
+        "periode": "March 2009",
+        "specialite": "English Medium"
+      },
+      {
+        "diplome": "S.S.C.",
+        "etablissement": "G.S.E.B.",
+        "lieu": null,
+        "periode": "March 2007",
+        "specialite": "English Medium"
+      }
+    ],
+    "competences": {
+      "langages_programmation": [],
+      "frameworks": [],
+      "outils": [
+        "Tally ERP 9",
+        "MS Word",
+        "Excel",
+        "Internet"
+      ],
+      "bases_donnees": [],
+      "autres": [
+        "Good written & verbal communication"
+      ]
+    },
+    "langues": [
+      {
+        "langue": "English",
+        "niveau": null
+      },
+      {
+        "langue": "Hindi",
+        "niveau": null
+      },
+      {
+        "langue": "Bengali",
+        "niveau": null
+      },
+      {
+        "langue": "Gujarati",
+        "niveau": null
+      }
+    ],
+    "certifications": [
+      {
+        "nom": "Certification in Tally ERP 9",
+        "organisme": null,
+        "date": null
+      }
+    ],
+    "projets": [],
+    "activites": [
+      "Dance (Bharatnatiyam)",
+      "Drawing",
+      "Floral Rangoli",
+      "Ball Race"
+    ],
+    "reseaux_sociaux": {
+      "linkedin": null,
+      "github": null,
+      "autres": null
+    },
+    "texte_brut": "Moumita Roy                                                                   Present Address: \nContact : 7874038946                                                                          C-2, Ground Floor,\nEmailID: rmoumita03@gmail.com                                                               Ashoknagar, Nr. Ami Society,                 \n                                                                                                Diwalipura, Baroda-390015\n                                                                                                                                \nCareer Objective:\nTo bring to your organization enthusiasm, dedication, responsibility, and good work ethic, \ncombined with a desire to utilize my skills and to achieve success through hard work.  \nEducational Qualification:\nMBA From Swami Vivekanand University with 70.44 % (First Class)\nB.Com From  M.S. University with 54 % in 1st year 2010\nB.Com From  M.S. University with 56 % in 2nd year 2011 \nB.Com From  M.S. University with 58 % in 3rd year 2012 \nPassed H.S.C. from G.S.H.E.B with 75 % in March 2009( English Medium)                               \nPassed S.S.C. from G.S.E.B. with 71% in March 2007(English Medium)\nCertification in Tally ERP 9\nExperience:\nName of Company: - Orion Education Pvt Ltd August 2012 to Till Now\nDesignation:              Account Assistant\nIt is one of the Education firm that provides courses from management to technical courses.\nMaking Receipts & Vouchers.\nHandling Day to Day cash and all bank transaction.\nAll audit work and filling return.\nMonthly Salary distribution.\nMaintaining MIS.\nMaking Profit statement after analyzing data.\nMaking Debtors billing sheet and coordinate with them.\nMaintained  an  effective  system  for  analyzing  and  reporting  on  operating  and  capital\nexpenditure\nDealt with a turnover of 1 crore.\nMaintaining records.\nOther experience : Recruiting & HR roles i.e taking interviews, deciding salary.\nStrength:\nPositive Thinking\nHelpful\nSelf Motivated\nHard Working & Punctual\nPerfect Planning & Management\n1\nProfessional Skill:  \nTally ERP 9\nInternet , Official mails etc.\nMS Word, Excel\nGood written & verbal communication\n Extra Curricular Activity : \nDance (Bharatnatiyam)\nDrawing\nFloral Rangoli, Ball Race\nPersonal Details:\nDate of Birth          :     21-02-1991\nAddress                   :     C-2, Ground Floor, Ashoknagar , Nr. Ami Society, Diwalipura, Baroda-           \n390015\n  Language Known :      English, Hindi, Bengali, Gujarati\nDeclaration:\n                    I hereby declare that all the statements given above are correct and  true on\nbehalf of my knowledge. If a chance is given to me, I am sure that I will do my best towards my\nwork and conduct.\nThank You\nMoumita Roy   \n                                                                \n2"
+  }
+},
+{
+  "job_id": "a956f5b9-1624-4f5c-ba34-60436d39145e",
+  "status": "COMPLETED",
+  "filename": "10.pdf",
+  "result": {
+    "nom": "Ayush Pandey",
+    "email": "shub.pandey7@yahoo.in",
+    "telephone": [
+      "+91-8765599273",
+      "+91-8115031253"
+    ],
+    "adresse": {
+      "actuelle": "Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh - 208005 INDIA",
+      "permanente": "Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh - 208005 INDIA"
+    },
+    "titre_poste": "Design & Development Engineer",
+    "profil": "Ingénieur mécanique avec expérience dans la conception et le développement de produits, la simulation de casting et l'analyse de finite éléments",
+    "experience_professionnelle": [
+      {
+        "poste": "Design & Development Engineer",
+        "entreprise": "Frontier Alloy Steels Ltd.",
+        "lieu": "Kanpur, U.P-INDIA",
+        "periode": "Juin 2013 - Présent",
+        "description": "Conception et développement de produits, simulation de casting, analyse de finite éléments, inspection de produits, analyse de défauts, planification de processus, gestion de projet"
+      }
+    ],
+    "formation": [
+      {
+        "diplome": "Bachelor en ingénierie mécanique",
+        "etablissement": "Seth Sriniwas Agarwal Institute of Engineering & Technology (U.P.T.U)",
+        "lieu": "Kanpur",
+        "periode": "2013",
+        "specialite": null
+      },
+      {
+        "diplome": "XIIth standard",
+        "etablissement": "Sardar Patel Inter College",
+        "lieu": "Kanpur",
+        "periode": "2009",
+        "specialite": null
+      },
+      {
+        "diplome": "Xth standard",
+        "etablissement": "Ram Krishana Mission Higher Secondary School",
+        "lieu": "Kanpur",
+        "periode": "2007",
+        "specialite": null
+      },
+      {
+        "diplome": "Diplôme en informatique",
+        "etablissement": null,
+        "lieu": null,
+        "periode": null,
+        "specialite": null
+      }
+    ],
+    "competences": {
+      "langages_programmation": [],
+      "frameworks": [],
+      "outils": [
+        "CATIA",
+        "ProCAST",
+        "UG-NX",
+        "Solid-Works",
+        "ANSYS",
+        "SolidCAM",
+        "AutoCAD",
+        "AviCAD"
+      ],
+      "bases_donnees": [],
+      "autres": [
+        "Conception assistée par ordinateur",
+        "Simulation de casting",
+        "Analyse de finite éléments"
+      ]
+    },
+    "langues": [
+      {
+        "langue": "Anglais",
+        "niveau": null
+      },
+      {
+        "langue": "Hindi",
+        "niveau": null
+      }
+    ],
+    "certifications": [],
+    "projets": [
+      {
+        "nom": "Coupler/Knuckle",
+        "description": "Conception et développement de composants pour wagons",
+        "technologies": [
+          "CATIA",
+          "ProCAST",
+          "ANSYS"
+        ]
+      },
+      {
+        "nom": "Draft Gear SL-76",
+        "description": "Conception et développement de composants pour wagons",
+        "technologies": [
+          "CATIA",
+          "ProCAST",
+          "ANSYS"
+        ]
+      },
+      {
+        "nom": "Automated Flexiable Transfer Line",
+        "description": "Conception et développement de systèmes de transfert",
+        "technologies": [
+          "CATIA",
+          "ProCAST",
+          "ANSYS"
+        ]
+      },
+      {
+        "nom": "Coach Coupler with Balanced Draft Gear",
+        "description": "Conception et développement de composants pour wagons",
+        "technologies": [
+          "CATIA",
+          "ProCAST",
+          "ANSYS"
+        ]
+      }
+    ],
+    "activites": [
+      "Sound Engineering",
+      "Travelling",
+      "Singing"
+    ],
+    "reseaux_sociaux": {
+      "linkedin": null,
+      "github": null,
+      "autres": null
+    },
+    "informations_supplementaires": {
+      "numero_passeport": "M8103020",
+      "lieu_de_delivrance": "Lucknow",
+      "date_d_expiration": "30/03/2025",
+      "nom_du_pere": "Mr. Bal Krishna Pandey",
+      "date_de_naissance": "26 octobre 1992",
+      "lieu_de_naissance": "Kanpur, U.P, Inde",
+      "etat_civil": "Célibataire"
+    },
+    "texte_brut": "Curriculum Vitae\nAyush Pandey\nCurrent Address: Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh -\n208005 INDIA.\nPermanent Address:  Plot No. 122/650, Shastri Nagar, Kanpur, Uttar Pradesh -\n208005 INDIA.\nPassport No.: M8103020                                           Place of Issue: Lucknow\nExpiry Date     :   30/03/2025\n shub.pandey7@yahoo.in\n+91-8765599273\n+91-8115031253\nObjective:\nChallenging and rewarding suitable position in a growth-oriented organization, this offers diverse job responsibility in\nMechanical Engineering, New Product Introduction and will fully utilize my technical and managerial skills.\nEducation Qualification:\nBachelor in Mechanical Engineering, Seth Sriniwas Agarwal Institute of Engineering & Technology (U.P.T.U) ,\nKanpur 2013\n            Awarded – (71.7%) First Class\nCompleted XIIth standard in the year 2009 from Sardar Patel Inter College , Kanpur (U.P Board)\nAwarded – (64.5%) First Class\nCompleted  Xth  standard in the year 2007 from  Ram Krishana Mission Higher Secondary School , Kanpur\n(U.P Board)\nAwarded – (71%) First Class\nEmployment History:\nFrontier Alloy Steels Ltd., Kanpur, U.P-INDIA\nDesign & Development Engineer in D&D Deptt., June 2013- Present\nUnderstand and Study the complete component drawings.\nDeveloping 3D Modelling and 2D drawings (with GD&T) of component and pattern.\nFinite Element Analysis for stress, strain and deformation analysis with the help of ANSYS software.\nCasting Simulation to solve methoding and find out defects like shrinkage through ProCAST software before \nproduction.\nReverse Engineering Process.\nMachining inspection.\nInspection of the products.\nDefect analysis and then implement the ways to minimize present defect within short time.\nProcess planning & execution.\nTo lead the shop floor as per requirement. (When products are under development Deptt.)\nMaintain all the records as per international standards.\nTo develop different types of components. \nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n1 of 3\nSpecial Purpose Machine to remove burs from sharp corner edges after machining.\nSoftware Skill: Having Strong command on below given software for computer aided designing.\nCATIA* for 3D Modeling (Part/Assembly) and Drafting both.\nProCAST* for Casting Simulation to detect shrinkage, air entrapment & molten metal flow.\nUG-NX* for 3D Modeling (Part/Assembly), Drafting & further analysis.\nSolid-Works* for 3D Modeling (Part/Assembly/Drafting).\nANSYS* knowledge for Finite Element Analysis (Structural Analysis).\nSolidCAM* basic knowledge for machining.\nAutoCAD*, AviCAD* for Drafting.\nReverse Engineering.\nDiploma in computer application.                                                                       \nTechnical Skill:\nExcellent Skills in Designing (2D Drawings & 3D models).\nExcellent Skills in Casting Manufacturing Process.\nPipe Designing\nReverse Engineering\nComputer Aided Designing\nGood presenter.\nPlant layout design & development\nProcess Planning, Facility planning & documentations\nProject management, risk management, lesson learning and implementation\nMachine Specification and finalization \nSummer Internship:\nSummer internship in  POWER GRID CORPORATION OF INDIA LIMITED of one month in 2011.\nSummer internship in  P.W.D of one month in 2012.\nSummer internship in  FRONTIER SPRING PVT LTD. on topic Manufacturing of Hot Coiled Helical \nSprings of one month in 2012 .\nMajor Projects:\nCurrent industrial project on  “Coupler/Knuckle”, which are also using in wagons (Industrial Project, \nSep-2014) (5 Team Members)\nRole: In this project I did all the designing & developing part of components such as drafting, 3D \nmodeling, Casting Simulation for defect free casting, Quality proof casting & Documentation. \nIndustrial Project on “ Draft Gear SL-76”,  which are using in wagons (Industrial Project, Nov-2013).\nRole: In this project I lead the designing portion for this product. (5 Team Members)\nAUTOMATED FLEXIALBE TRANSFER LINE (College Project, March-2013)\nRole: In this project I completed all the designing part such as 2D-Drawings, 3D-Modeling.                     \n(3 Team Members)\nRunning Project- Coach Coupler with Balanced Draft Gear .\nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n2 of 3\nBalanced Draft Gear is such type of shock absorber, who sucks the load in buff mode, and when the draw \nmode starts, it releases the absorber energy. i.e. It works on both draw and buff mode. Using in LHB \nCoaches. (7 Team Members)\nPersonal:\nFather’s Name    :    Mr. Bal Krishna Pandey\nDate of Birth          : 26 October 1992\nPlace of Birth         : Kanpur, U.P, India\nMarital Status        : Unmarried\nInterests                  : Sound Engineering, Travelling, Singing\nLanguages:      \n \nEnglish \nHindi\nSocial Responsibility:  Eco friendly practices.\nStrength:\nConfidence\nGood Communication\nPositive Attitude\nGood Listener & Good Speaker\nAbility to established understanding in between team members for better future of both employees and organisation.\nPrinciples:\nHonest & Smart/Hard Working\nDeclaration:\nI hereby declare that all the information mentioned above is true of my knowledge and I’ll work with full dedication and\nwill help in raising the company.\nDate: 20/May/2015\nPlace: Kanpur-U.P                                                                                  (AYUSH PANDEY)\nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n3 of 3\nAyush Pandey                            +91-8765599273            shub.pandey7@yahoo.in                    Page\n4 of 3"
+  }
+}
+  
+]

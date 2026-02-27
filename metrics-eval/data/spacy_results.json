@@ -1,0 +1,358 @@
+[
+  {
+    "filename": "1.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.361,
+      "extraction_seconds": 0.017,
+      "total_seconds": 0.378
+    },
+    "email": "mikewanaswa@gmail.com",
+    "fullName": "Personal Information",
+    "phone": " 22859930",
+    "linkedin": null,
+    "github": null,
+    "sections": ["Education", "Projects"],
+    "competences": [
+      "FIBER",
+      "deployment",
+      "LAN Design",
+      "IP Cameras",
+      "Biometrics Security Controls.",
+      "Links.",
+      "VoIP installation and support",
+      "P2P",
+      "VPN and",
+      "Internet.",
+      "Servers",
+      "Printers.",
+      "Printers",
+      "WAN design",
+      "installation and support."
+    ],
+    "work_experience": [],
+    "education": []
+  },
+  {
+    "filename": "2.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.194,
+      "extraction_seconds": 0.002,
+      "total_seconds": 0.197
+    },
+    "email": "ardraprasad93@gmail.com",
+    "fullName": "Curriculam Vitae",
+    "phone": " 98914235",
+    "linkedin": null,
+    "github": null,
+    "sections": ["WorkExperience"],
+    "competences": [
+      "competences",
+      "COMPUTER KNOWLEDGE",
+      "C++",
+      "ACHIEVEMENTS",
+      "8893246785",
+      "HOBBIES",
+      "Fresher",
+      "PERSONAL DETAILS",
+      "Hindi",
+      "Malayalam",
+      "DECLARATION",
+      "my knowledge and belief."
+    ],
+    "work_experience": [
+      {
+        "period": "Date of Birth : 23-12-1993",
+        "description": [
+          "Nationality : India",
+          "Sex : Female",
+          "Marital Status : Single",
+          "Language known : English, Hindi, Malayalam",
+          "(speak, read and write)",
+          "DECLARATION",
+          "I declare that the information and facts stated here in are true and correct to the best of",
+          "my knowledge and belief."
+        ]
+      },
+      {
+        "period": " Page 3 | ardraprasad93@gmail.com",
+        "description": []
+      }
+    ],
+    "education": []
+  },
+  {
+    "filename": "3.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.082,
+      "extraction_seconds": 0.001,
+      "total_seconds": 0.083
+    },
+    "email": "satyamce@gmail.com",
+    "fullName": "SATYAM RICHHARIYA",
+    "phone": "91837588",
+    "linkedin": null,
+    "github": null,
+    "sections": [],
+    "competences": [
+      "competences.",
+      "Name Satyam Richhariya",
+      "Languages Known English",
+      "Hindi",
+      "New Mahavir Nagar",
+      "New Delhi",
+      "110058"
+    ],
+    "work_experience": [],
+    "education": []
+  },
+  {
+    "filename": "4.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.201,
+      "extraction_seconds": 0.002,
+      "total_seconds": 0.204
+    },
+    "email": "salman.ali19@gmail.com",
+    "fullName": "MOHAMMAD SALMAN ALI",
+    "phone": "75037290",
+    "linkedin": null,
+    "github": null,
+    "sections": [],
+    "competences": [],
+    "work_experience": [],
+    "education": []
+  },
+  {
+    "filename": "5.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.241,
+      "extraction_seconds": 0.006,
+      "total_seconds": 0.247
+    },
+    "email": "viren0312@gmail.com",
+    "fullName": "VIREN V. TIMBADIYA",
+    "phone": "99091988",
+    "linkedin": null,
+    "github": null,
+    "sections": ["Education"],
+    "competences": [
+      "competences and",
+      "knowledge. A company",
+      "Designation - Product Specialist",
+      "professionals.",
+      "Forum",
+      "In Clinic Service program",
+      "and enhance customer l"
+    ],
+    "work_experience": [],
+    "education": [
+      {
+        "period": "2015",
+        "degree": " I have passed my Diploma Pharmacy and Degree Pharmacy with Second Class",
+        "school": "from SAURASTRA UNIVERSITY."
+      }
+    ]
+  },
+  {
+    "filename": "6.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.367,
+      "extraction_seconds": 0.004,
+      "total_seconds": 0.373
+    },
+    "email": "shub.pandey7@yahoo.in",
+    "fullName": "Ayush Pandey",
+    "phone": "87655992",
+    "linkedin": null,
+    "github": null,
+    "sections": ["Education"],
+    "competences": [
+      "competences.",
+      "Kanpur",
+      "Frontier Alloy Steels Ltd.",
+      "U.P-INDIA",
+      "production."
+    ],
+    "work_experience": [],
+    "education": [
+      {
+        "period": "2013",
+        "degree": " Bachelor in Mechanical Engineering, Seth Sriniwas Agarwal Institute of Engineering & Technology (U.P.T.U) ,",
+        "school": " Completed Xth standard in the year 2007 from Ram Krishana Mission Higher Secondary School, Kanpur"
+      }
+    ]
+  },
+  {
+    "filename": "7.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.177,
+      "extraction_seconds": 0.003,
+      "total_seconds": 0.18
+    },
+    "email": "alamdar1710@gmail.com",
+    "fullName": "Alamdar .S. Sayyed",
+    "phone": "91 897629",
+    "linkedin": null,
+    "github": null,
+    "sections": ["Education"],
+    "competences": [
+      "FINAL YEAR PROJECT",
+      "conditioning system.",
+      "Catia.",
+      "the different complicated problems."
+    ],
+    "work_experience": [],
+    "education": [
+      {
+        "period": null,
+        "degree": " Bachelors of Engineering in Mechanical from Pune University (59.27%)",
+        "school": "FINAL YEAR PROJECT"
+      }
+    ]
+  },
+  {
+    "filename": "8.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.193,
+      "extraction_seconds": 0.002,
+      "total_seconds": 0.196
+    },
+    "email": "ranji90kumar@gmail.com",
+    "fullName": "Resume",
+    "phone": "98848955",
+    "linkedin": null,
+    "github": null,
+    "sections": ["Education"],
+    "competences": [
+      "competences to grow along",
+      "innovative and flexible.",
+      "INSTITUTION",
+      "YEAR OF PERCENTAGE OF",
+      "COURSE",
+      "UNIVERSITY PASSING MARKS OBTAINED",
+      "D.G.Vaishnav College",
+      "Chennai",
+      "Sethu Bhaskara.Mat. Hr.",
+      "Sec. School",
+      "Ebenezer marcus mat. Hr.",
+      "Tally9.0",
+      "HTML",
+      "arranging and invoicing",
+      "the policy",
+      "and facilitating claims."
+    ],
+    "work_experience": [],
+    "education": []
+  },
+  {
+    "filename": "9.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.142,
+      "extraction_seconds": 0.002,
+      "total_seconds": 0.145
+    },
+    "email": "rmoumita03@gmail.com",
+    "fullName": "Moumita Roy Present Address:",
+    "phone": " 78740389",
+    "linkedin": null,
+    "github": null,
+    "sections": ["Education", "WorkExperience"],
+    "competences": ["expenditure", "deciding salary."],
+    "work_experience": [
+      {
+        "period": "Name of Company: - Orion Education Pvt Ltd August 2012 to Till Now",
+        "description": [
+          "Designation: Account Assistant",
+          "It is one of the Education firm that provides courses from management to technical courses.",
+          " Making Receipts & Vouchers.",
+          " Handling Day to Day cash and all bank transaction.",
+          " All audit work and filling return.",
+          " Monthly Salary distribution."
+        ]
+      },
+      {
+        "period": " Maintaining MIS.",
+        "description": [
+          " Making Profit statement after analyzing data.",
+          " Making Debtors billing sheet and coordinate with them."
+        ]
+      },
+      {
+        "period": " Maintained an effective system for analyzing and reporting on operating and capital",
+        "description": ["expenditure", " Dealt with a turnover of 1 crore."]
+      },
+      {
+        "period": " Maintaining records.",
+        "description": [
+          " Other experience : Recruiting & HR roles i.e taking interviews, deciding salary.",
+          "Strength:",
+          " Positive Thinking",
+          " Helpful",
+          " Self Motivated",
+          " Hard Working & Punctual",
+          " Perfect Planning & Management",
+          "1",
+          "Professional Skill:",
+          " Tally ERP 9"
+        ]
+      },
+      {
+        "period": " Internet , Official mails etc.",
+        "description": [
+          " MS Word, Excel",
+          " Good written & verbal communication",
+          "Extra Curricular Activity:",
+          " Dance (Bharatnatiyam)",
+          " Drawing",
+          " Floral Rangoli, Ball Race",
+          "Personal Details:"
+        ]
+      },
+      {
+        "period": "Date of Birth : 21-02-1991",
+        "description": [
+          "Address : C-2, Ground Floor, Ashoknagar , Nr. Ami Society, Diwalipura, Baroda-",
+          "390015",
+          "Language Known : English, Hindi, Bengali, Gujarati",
+          "Declaration:",
+          "I hereby declare that all the statements given above are correct and true on",
+          "behalf of my knowledge. If a chance is given to me, I am sure that I will do my best towards my",
+          "work and conduct.",
+          "Thank You",
+          "Moumita Roy",
+          "2"
+        ]
+      }
+    ],
+    "education": []
+  },
+  {
+    "filename": "10.pdf",
+    "timings": {
+      "pdf_to_text_seconds": 0.356,
+      "extraction_seconds": 0.005,
+      "total_seconds": 0.361
+    },
+    "email": "shub.pandey7@yahoo.in",
+    "fullName": "Ayush Pandey",
+    "phone": "87655992",
+    "linkedin": null,
+    "github": null,
+    "sections": ["Education"],
+    "competences": [
+      "competences.",
+      "Kanpur",
+      "Frontier Alloy Steels Ltd.",
+      "U.P-INDIA",
+      "production."
+    ],
+    "work_experience": [],
+    "education": [
+      {
+        "period": "2013",
+        "degree": " Bachelor in Mechanical Engineering, Seth Sriniwas Agarwal Institute of Engineering & Technology (U.P.T.U) ,",
+        "school": " Completed Xth standard in the year 2007 from Ram Krishana Mission Higher Secondary School, Kanpur"
+      }
+    ]
+  }
+]
